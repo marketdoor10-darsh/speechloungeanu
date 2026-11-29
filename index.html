@@ -35,12 +35,17 @@
     box-shadow: 0 6px 20px -3px rgba(27, 77, 62, 0.12);
   }
  /* Prevent sticky header from covering section headings */
-[id$="-section"],
+/* Standard section navigation */
+[id$="-section"] {
+  scroll-margin-top: 5.75rem;
+}
+
+/* Adjust the remaining navigation sections */
 #global-telepractice,
 #delivery-modes,
 #therapist-profile,
 #faqs {
-  scroll-margin-top: 5.75rem;
+  scroll-margin-top: 5rem;
 }
 </style>
 <style>
