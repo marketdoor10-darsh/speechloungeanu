@@ -34,6 +34,10 @@
   .shadow-card-hover:hover {
     box-shadow: 0 6px 20px -3px rgba(27, 77, 62, 0.12);
   }
+ /* Prevent sticky header from covering section headings */
+[id$="-section"] {
+  scroll-margin-top: 6rem;
+}
 </style>
 <style>
     body {
